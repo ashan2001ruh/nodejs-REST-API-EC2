@@ -18,12 +18,17 @@ connectDB();
 //routes
 app.use("/api/users", userRoutes);
 
-app.use("/api/products", (req, res) => {
+app.use("/api/goods", (req, res) => {
   return res.status(200).json({
-    message: "This is new feature change, a new route for products samin",
+    message: "This is new feature change, a new route for products (goods) has been added.",
   });
 });
 
+app.use("/api/products", (req, res) => {
+  return res.status(200).json({
+    message: "This is new feature change, a new route for products (goods) has been added twice.",
+  });
+});
 //error handler
 app.use(errorHandler);
 
